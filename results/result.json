@@ -1,0 +1,17 @@
+{
+ "name": "rosb_moveit2",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "above the straight joint-space line, all plans valid",
+ "metric": "valid plan rate",
+ "value": 1.0,
+ "chance": 0.7167,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.007,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 08:56",
+ "notes": "MoveIt 2 (Coleman et al. 2014), ROS 2 Humble packages, move_group with the OMPL pipeline; 60 problems, 0 plans rejected by the re-check, error codes of the rest {}, median time 0.017 s; 24 s CPU; seed 777"
+}
